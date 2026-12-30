@@ -16,7 +16,7 @@
 
 | | Recipe | Taste | Time | Access |
 |:-:|:--|:--|:--|:--|
-| 🍅 | **[Secret Sauce](secret-sauce.md)** | Smoky, sweet, deep | 36 hours | 🔒 Confidential |
+| 🍅 | **[Secret Sauce](secret-sauce.md)** | Smoky, sweet, deep | 36 hours | 🔒 Head chef |
 | 🌿 | **[Green Herb Sauce](green-herb-sauce.md)** | Bright, sharp, fresh | 15 minutes | Kitchen team |
 | 🌶️ | **[Golden Pepper Relish](golden-pepper-relish.md)** | Sweet with a slow heat | 50 minutes | Kitchen team |
 

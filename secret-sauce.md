@@ -1,6 +1,6 @@
 # 🍅 Secret Sauce: Master Recipe
 
-> **CONFIDENTIAL.** Internal use only.
+> **Our house recipe.** Kept by the head chef.
 
 **Makes** 7 kg · **Cook** 75 minutes · **Rest** 36 hours
 
